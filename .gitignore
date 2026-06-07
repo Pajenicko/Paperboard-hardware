@@ -1,0 +1,7 @@
+.DS_Store
+fp-info-cache
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.lck
+_autosave-*

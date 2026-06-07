@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "epd_breakout")(type "Legacy")(uri "${KIPRJMOD}/epd_breakout.lib")(options "")(descr ""))
+  (lib (name "epdiy")(type "KiCad")(uri "${KIPRJMOD}/epdiy.kicad_sym")(options "")(descr ""))
+)
